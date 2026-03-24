@@ -15,7 +15,7 @@ class Tarefa {
     private String titulo;
     private boolean concluida;
 
-    // Getters e Setters (O IntelliJ pode gerar isso para você com Alt+Insert)
+   
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
     public String getTitulo() { return titulo; }
